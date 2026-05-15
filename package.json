@@ -1,0 +1,24 @@
+{
+  "name": "kling-cli",
+  "version": "1.0.0",
+  "description": "可灵 AI 平台 CLI 工具 — 通过 OpenCLI 浏览器桥接操控可灵网页版，复用用户网页版会员登录态",
+  "type": "module",
+  "main": "src/cli.ts",
+  "scripts": {
+    "balance": "npx opencli kling:balance",
+    "generate": "npx opencli kling:generate"
+  },
+  "keywords": ["kling", "klingai", "opencli", "ai-video", "browser-automation"],
+  "license": "MIT",
+  "peerDependencies": {
+    "@jackwener/opencli": "^1.7.0"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.33.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "tsx": "^4.0.0",
+    "@types/node": "^20.0.0"
+  }
+}

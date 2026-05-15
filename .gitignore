@@ -1,0 +1,7 @@
+node_modules/
+dist/
+tmp/
+*.tmp
+.env
+.env.local
+cookies*.json
