@@ -1,7 +1,7 @@
 # 可灵 CLI (Kling CLI)
 
 通过 **OpenCLI 浏览器桥接**操控可灵 AI 网页版（klingai.com），复用用户已有的网页版会员登录态，无需额外购买 API 套餐。
-
+目前仅支持视频生成功能，后续功能还在开发
 ## 前置要求
 
 - [OpenCLI](https://github.com/jackwener/opencli) daemon + Chrome Extension 已安装并运行
